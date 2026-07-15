@@ -40,9 +40,7 @@ public class firstTest1 {
             page.getByText("Login").click();
 
 
-          //i added here which i cdid modify
-            String dashTitle = page.title();
-            System.out.println(dashTitle);
+
 
 
 
